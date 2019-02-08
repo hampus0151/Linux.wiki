@@ -1,0 +1,1 @@
+shutdown stänger av datorn efter 1 min
